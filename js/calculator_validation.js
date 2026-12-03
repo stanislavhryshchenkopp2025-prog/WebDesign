@@ -87,6 +87,7 @@ function validateCalculatorTargetScore() {
 
 function validateCalculatorDuration() {
     if (calculatorDurationInput.value === "") {
+        showCalculatorError(calculatorDurationInput, "Мінімальна тривалість навчання — 1 місяць.");
         return false;
     }
 
