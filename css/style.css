@@ -946,7 +946,13 @@ body > footer {
 }
 
 #reviews .swiper-slide {
+    display: flex;
+    flex-direction: column;
     height: var(--reviews-card-height);
+}
+
+#reviews .swiper-slide > footer {
+    margin-top: auto;
 }
 
 @media (min-width: 360px) {

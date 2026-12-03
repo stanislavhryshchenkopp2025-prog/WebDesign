@@ -161,7 +161,7 @@ phoneInput.addEventListener("input", () => {
 });
 
 // дозволяє вводити лише цифри у поля поточного та бажаного балу
-const leaveOnlyDigits = (input) => input.value = input.value.replace(/\D/g, "");
+const leaveOnlyDigits = (input) => input.value = input.value.replace(/\D/g, "").slice(0, 3);
 currentScoreInput.addEventListener("input", () => leaveOnlyDigits(currentScoreInput));
 targetScoreInput.addEventListener("input", () => leaveOnlyDigits(targetScoreInput));
 durationInput.addEventListener("input", () => {
