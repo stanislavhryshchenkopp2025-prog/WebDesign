@@ -267,13 +267,6 @@ successDialog.addEventListener("click", (event) => {
     if (event.target === event.currentTarget) successDialog.close();
 });
 
-successDialog.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-        event.preventDefault();
-        successDialog.close();
-    }
-});
-
 successDialog.addEventListener("close", () => {
     contactForm.querySelector('button[type="submit"]').focus();
 });
