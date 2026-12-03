@@ -11,7 +11,7 @@
     --border-default-color: #e8edf3;
     --background-surface-color: #fff;
     --background-section-color: #fbfcfe;
-    --font-family-site: "Segoe UI", "Lato", "Lato Fallback", Arial, sans-serif;
+    --font-family-site: "Segoe UI", Arial, sans-serif;
     --font-family-icons: "Font Awesome 6 Free";
     --font-size-small: 15px;
     --font-size-base: 15px;
@@ -42,15 +42,6 @@
   font-weight: 400;
   font-display: swap;
   src: url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/webfonts/fa-regular-400.woff2") format("woff2");
-}
-
-@font-face {
-  font-family: "Lato Fallback";
-  src: local("Arial");
-  size-adjust: 97.5%;
-  ascent-override: 99%;
-  descent-override: 24%;
-  line-gap-override: 0%;
 }
 
 * {
