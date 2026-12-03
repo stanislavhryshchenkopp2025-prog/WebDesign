@@ -8,20 +8,17 @@
         <title>ONLYMATH-UA — онлайн-школа математики для учнів 1–11 класів</title>
         <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
         
-        <!-- Попереднє з'єднання з усіма CDN -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="preconnect" href="https://cdn.tailwindcss.com">
+        <!-- Попереднє з'єднання з CDN бібліотек -->
         <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
         <link rel="preconnect" href="https://unpkg.com" crossorigin>
 
-        <!-- Критичні стилі (не відкладаємо, щоб не ламати перший екран) -->
-        <script src="https://cdn.tailwindcss.com"></script>
+        <!-- Критичні стилі (tailwind.min.css обов'язково ПЕРЕД style.css) -->
+        <link rel="stylesheet" href="css/tailwind.min.css">
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 
-        <!-- Асинхронне завантаження шрифтів та бібліотек (не блокують показ сайту) -->
+        <!-- Асинхронне завантаження іконок та слайдера -->
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" media="print" onload="this.media='all'">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" media="print" onload="this.media='all'">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" media="print" onload="this.media='all'">
